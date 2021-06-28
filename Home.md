@@ -1,0 +1,1 @@
+We only use HTML, CSS and Plain JavaScript for this project.
